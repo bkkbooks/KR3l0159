@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3l0159_001.yaml, hash: 'sha256:7c621bc50bb2a2634ca2f8d2d50d878a31951e32c137c68fe60e5b6f5daaf198'}
+  - {seq: 1, filename: KR3l0159_001.yaml, hash: 'sha256:f98a7a4c8930f5312f47dd50a326c11d81152a00341cf599175f1d956aab3ab3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3l0159_001.markers.yaml, hash: 'sha256:40cd8e9c3b6ea1793ec5e2fc5dde17bba8d8fa22dae9f669f73aee46bda51fef'}
+  - {seq: 1, role: markers, filename: assets/KR3l0159_001.markers.yaml, hash: 'sha256:bb4e1125e0a214f84921759daa5a7e219ec8e3bce2a6adf54b02606a76eb3fab'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 東越祭蛇記
   type: section
   level: 1
-hash: sha256:0a6f3172b57dd383d3e992f9acebb783a5bddb9377e228f884124757325ad977
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c1926a5dcc85ee03390a7e14ecb8cd2ca47bf488fe75b0dbd51a1f790ce77c4f
